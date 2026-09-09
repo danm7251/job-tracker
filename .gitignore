@@ -1,0 +1,32 @@
+# IDE / editor
+.idea/
+.vscode/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sw?
+
+# .NET
+backend/bin/
+backend/obj/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local environment/config
+*.local
+.env
+.env.*
+!.env.example
