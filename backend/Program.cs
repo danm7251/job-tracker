@@ -10,7 +10,7 @@ builder.Services.AddOpenApi();
 
 // Pull connection string from configuration and connect to DB.
 var connectionString = builder.Configuration.GetConnectionString("Database");
-builder.Services.AddDbContext<JobTrackerDbContext>(options => options.UseNpgsql(connectionString));
+builder.Services.AddDbContext<JobTrackerDbContext>(options => options.UseSqlite(connectionString));
 
 var app = builder.Build();
 
